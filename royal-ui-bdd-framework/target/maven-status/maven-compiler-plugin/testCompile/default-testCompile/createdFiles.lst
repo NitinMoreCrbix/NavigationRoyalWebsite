@@ -1,0 +1,5 @@
+com\nitin\automation\royal_ui_bdd\utils\ConfigReader.class
+com\nitin\automation\royal_ui_bdd\stepdefinitions\NavigationSteps.class
+com\nitin\automation\royal_ui_bdd\factory\DriverFactory.class
+com\nitin\automation\royal_ui_bdd\hooks\Hooks.class
+com\nitin\automation\royal_ui_bdd\runner\TestRunner.class
